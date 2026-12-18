@@ -2,9 +2,11 @@ import socket
 import termcolor
 import pyfiglet
 
+VERSION = "1.0.1"
+
 try:
     banner = termcolor.colored(pyfiglet.figlet_format("RECON-X"), "light_green")
-    version = termcolor.colored(f"v1.0.0", "light_cyan")
+    version = termcolor.colored(f"v{VERSION}", "light_cyan")
     menu = f"\n[1] Domain to IP Lookup\n[2] Reverse DNS Lookup\n[3] Port Checker\n[4] Exit\n"
     print(banner + version)
     
