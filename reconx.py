@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 import socket
 import termcolor
 import pyfiglet
@@ -9,6 +10,7 @@ try:
     version = termcolor.colored(f"v{VERSION}", "light_cyan")
     menu = f"\n[1] Domain to IP Lookup\n[2] Reverse DNS Lookup\n[3] Port Checker\n[4] Exit\n"
     print(banner + version)
+    print(termcolor.colored("Run './updater.py' to check for updates", "yellow"))
     
     def domain_lookup():
         try:
