@@ -2,7 +2,7 @@ import socket
 import termcolor
 import pyfiglet
 
-VERSION = "1.0.1"
+VERSION = "1.0.0"
 
 try:
     banner = termcolor.colored(pyfiglet.figlet_format("RECON-X"), "light_green")
