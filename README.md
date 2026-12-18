@@ -1,2 +1,8 @@
-# Recon-X
-Recon-X is a network scanning tool.
+# RECON-X
+A Python CLI recon tool.
+
+## Install
+pip install -r requirements.txt
+
+## Run
+python reconx.py
